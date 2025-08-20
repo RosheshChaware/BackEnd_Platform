@@ -1,0 +1,12 @@
+{
+  "name": "backend_project",
+  "version": "1.0.0",
+  "description": "First Mega Project ",
+  "license": "ISC",
+  "author": "Roshesh Chaware",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
